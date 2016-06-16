@@ -1,5 +1,5 @@
 # ScheduleSetter.java
-## Created by Dominic martinez on 6/13/2016.
+## Created by Dominic Martinez on 6/13/2016.
  
 ### Constructors:
        ScheduleSetter (Activity mainActivity //pass on MainActivity in order to set schedule text)
